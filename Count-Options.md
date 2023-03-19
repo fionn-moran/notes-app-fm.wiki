@@ -1,4 +1,4 @@
-## 9) Count Notes
+## 10) Count Notes
 
 This option will open a sub-menu with more options to complete count operations, which will count your notes based on specific parameters.
 
